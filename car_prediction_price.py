@@ -4,7 +4,7 @@ import datetime
 import pickle
 
 
-cars_df = pd.read_excel("cars24-car-price.xlsx")
+cars_df = pd.read_excel("cars24-car-price.xlsx", engine="openpyxl")
 
 st.write(
     """
